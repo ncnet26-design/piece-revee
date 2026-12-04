@@ -1,0 +1,89 @@
+Catalogue : 53200 produits.
+ikea [ok] 3997 pages produits connues ; 400 visitées ; 331 produits relevés ; 69 pages sans fiche produit lisible ; 10 retirés ; réponses {"200":400}.
+maisonsdumonde [ok] [plans de site 1 {"410":1}, adresses 0, exemples  ; 0 autorisées] 0 pages produits connues ; 0 visitées ; 0 produits relevés ; 0 pages sans fiche produit lisible ; 0 retirés ; réponses {}.
+laredoute [ok] [plans de site 1 {"403":1}, adresses 0, exemples  ; 0 autorisées] 0 pages produits connues ; 0 visitées ; 0 produits relevés ; 0 pages sans fiche produit lisible ; 0 retirés ; réponses {}.
+conforama [ok] [plans de site 1 {"403":1}, adresses 0, exemples  ; 0 autorisées] 0 pages produits connues ; 0 visitées ; 0 produits relevés ; 0 pages sans fiche produit lisible ; 0 retirés ; réponses {}.
+but [interdit] 3890 pages produits connues ; 10 visitées ; 0 produits relevés ; 0 pages sans fiche produit lisible ; 0 retirés ; réponses {"403":10} (l'enseigne bloque les robots : on n'insiste pas).
+westwing [ok] 3784 pages produits connues ; 400 visitées ; 331 produits relevés ; 59 pages sans fiche produit lisible ; 9 retirés ; réponses {"200":390,"404":10}.
+kavehome [ok] [plans de site 1 {"429":1}, adresses 0, exemples  ; 0 autorisées] 0 pages produits connues ; 0 visitées ; 0 produits relevés ; 0 pages sans fiche produit lisible ; 0 retirés ; réponses {}.
+sklum [ok] 3998 pages produits connues ; 100 visitées ; 44 produits relevés ; 48 pages sans fiche produit lisible ; 9 retirés ; réponses {"200":92,"429":8} (l'enseigne bloque les robots : on n'insiste pas).
+habitat [ok] 1486 pages produits connues ; 400 visitées ; 368 produits relevés ; 30 pages sans fiche produit lisible ; 2 retirés ; réponses {"200":398,"404":1,"410":1}.
+alinea [ok] [plans de site 1 {"403":1}, adresses 0, exemples  ; 0 autorisées] 0 pages produits connues ; 0 visitées ; 0 produits relevés ; 0 pages sans fiche produit lisible ; 0 retirés ; réponses {}.
+madeindesign [ok] [plans de site 1 {"403":1}, adresses 0, exemples  ; 0 autorisées] 0 pages produits connues ; 0 visitées ; 0 produits relevés ; 0 pages sans fiche produit lisible ; 0 retirés ; réponses {}.
+leroymerlin [interdit] 3856 pages produits connues ; 10 visitées ; 0 produits relevés ; 0 pages sans fiche produit lisible ; 0 retirés ; réponses {"403":10} (l'enseigne bloque les robots : on n'insiste pas).
+castorama [ok] 2523 pages produits connues ; 400 visitées ; 105 produits relevés ; 295 pages sans fiche produit lisible ; 1 retirés ; réponses {"200":400}.
+manomano [ok] [plans de site 1 {"403":1}, adresses 0, exemples  ; 0 autorisées] 0 pages produits connues ; 0 visitées ; 0 produits relevés ; 0 pages sans fiche produit lisible ; 0 retirés ; réponses {}.
+selency [ok] 1550 pages produits connues ; 400 visitées ; 343 produits relevés ; 57 pages sans fiche produit lisible ; 0 retirés ; réponses {"200":400}.
+amazon [ok] [plans de site 1 {"202":1}, adresses 0, exemples /sitemap.xml (0) ; 0 autorisées] 0 pages produits connues ; 0 visitées ; 0 produits relevés ; 0 pages sans fiche produit lisible ; 0 retirés ; réponses {}.
+tikamoon [ok] [plans de site 1 {"403":1}, adresses 0, exemples  ; 0 autorisées] 0 pages produits connues ; 0 visitées ; 0 produits relevés ; 0 pages sans fiche produit lisible ; 0 retirés ; réponses {}.
+drawer [ok] 1559 pages produits connues ; 400 visitées ; 197 produits relevés ; 203 pages sans fiche produit lisible ; 17 retirés ; réponses {"200":400}.
+venteunique [ok] 11725 pages produits connues ; 400 visitées ; 345 produits relevés ; 15 pages sans fiche produit lisible ; 0 retirés ; réponses {"200":360,"404":11,"410":29}.
+miliboo [ok] 1467 pages produits connues ; 400 visitées ; 0 produits relevés ; 400 pages sans fiche produit lisible ; 0 retirés ; réponses {"200":400}.
+home24 [ok] [plans de site 1 {"403":1}, adresses 0, exemples  ; 0 autorisées] 0 pages produits connues ; 0 visitées ; 0 produits relevés ; 0 pages sans fiche produit lisible ; 0 retirés ; réponses {}.
+zarahome [ok] [plans de site 1 {"403":1}, adresses 0, exemples  ; 0 autorisées] 0 pages produits connues ; 0 visitées ; 0 produits relevés ; 0 pages sans fiche produit lisible ; 0 retirés ; réponses {}.
+ampm [ok] [plans de site 1 {"403":1}, adresses 0, exemples  ; 0 autorisées] 0 pages produits connues ; 0 visitées ; 0 produits relevés ; 0 pages sans fiche produit lisible ; 0 retirés ; réponses {}.
+bobochic [ok] 2640 pages produits connues ; 400 visitées ; 322 produits relevés ; 76 pages sans fiche produit lisible ; 5 retirés ; réponses {"200":398,"404":2}.
+socialite [ok] 1741 pages produits connues ; 400 visitées ; 306 produits relevés ; 94 pages sans fiche produit lisible ; 3 retirés ; réponses {"200":400}.
+sentou [ok] 50 pages produits connues ; 50 visitées ; 47 produits relevés ; 3 pages sans fiche produit lisible ; 0 retirés ; réponses {"200":50}.
+ligneroset [ok] [plans de site 40 {"200":39,"403":1}, adresses 7647, exemples /us/sitemap-index.xml (6), /en/sitemap-index.xml (6), /es/sitemap-index.xml (6), /at/sitemap-index.xml (6) ; 7564 autorisées] 0 pages produits connues ; 0 visitées ; 0 produits relevés ; 0 pages sans fiche produit lisible ; 0 retirés ; réponses {}.
+rochebobois [ok] 2242 pages produits connues ; 400 visitées ; 366 produits relevés ; 30 pages sans fiche produit lisible ; 4 retirés ; réponses {"200":396,"404":4}.
+fermliving [ok] 3520 pages produits connues ; 400 visitées ; 324 produits relevés ; 76 pages sans fiche produit lisible ; 0 retirés ; réponses {"200":400}.
+hay [ok] [plans de site 1 {"403":1}, adresses 0, exemples  ; 0 autorisées] 0 pages produits connues ; 0 visitées ; 0 produits relevés ; 0 pages sans fiche produit lisible ; 0 retirés ; réponses {}.
+muuto [ok] 197 pages produits connues ; 197 visitées ; 0 produits relevés ; 197 pages sans fiche produit lisible ; 0 retirés ; réponses {"200":197}.
+lafoirfouille [ok] 5125 pages produits connues ; 400 visitées ; 0 produits relevés ; 400 pages sans fiche produit lisible ; 0 retirés ; réponses {"200":400}.
+gifi [ok] 11999 pages produits connues ; 400 visitées ; 153 produits relevés ; 247 pages sans fiche produit lisible ; 0 retirés ; réponses {"200":400}.
+westelm [interdit] 11995 pages produits connues ; 10 visitées ; 0 produits relevés ; 0 pages sans fiche produit lisible ; 0 retirés ; réponses {"403":9,"erreur":1} (l'enseigne bloque les robots : on n'insiste pas).
+cb2 [ok] [plans de site 1 {"403":1}, adresses 0, exemples  ; 0 autorisées] 0 pages produits connues ; 0 visitées ; 0 produits relevés ; 0 pages sans fiche produit lisible ; 0 retirés ; réponses {}.
+crateandbarrel [ok] [plans de site 1 {"403":1}, adresses 0, exemples  ; 0 autorisées] 0 pages produits connues ; 0 visitées ; 0 produits relevés ; 0 pages sans fiche produit lisible ; 0 retirés ; réponses {}.
+article [ok] 1068 pages produits connues ; 400 visitées ; 9 produits relevés ; 391 pages sans fiche produit lisible ; 15 retirés ; réponses {"200":56,"202":344}.
+schoolhouse [ok] 94 pages produits connues ; 107 visitées ; 84 produits relevés ; 10 pages sans fiche produit lisible ; 12 retirés ; réponses {"200":94,"404":13}.
+luluandgeorgia [ok] 6443 pages produits connues ; 400 visitées ; 319 produits relevés ; 81 pages sans fiche produit lisible ; 14 retirés ; réponses {"200":400}.
+burrow [ok] 356 pages produits connues ; 356 visitées ; 307 produits relevés ; 49 pages sans fiche produit lisible ; 0 retirés ; réponses {"200":356}.
+rejuvenation [interdit] 5872 pages produits connues ; 10 visitées ; 0 produits relevés ; 0 pages sans fiche produit lisible ; 0 retirés ; réponses {"403":9,"erreur":1} (l'enseigne bloque les robots : on n'insiste pas).
+dwr [ok] [plans de site 1 {"403":1}, adresses 0, exemples  ; 0 autorisées] 0 pages produits connues ; 0 visitées ; 0 produits relevés ; 0 pages sans fiche produit lisible ; 0 retirés ; réponses {}.
+jysk [ok] [plans de site 1 {"200":1}, adresses 4380, exemples /sitemap.xml (4380) ; 4380 autorisées] 0 pages produits connues ; 0 visitées ; 0 produits relevés ; 0 pages sans fiche produit lisible ; 0 retirés ; réponses {}.
+sostrenegrene [ok] [plans de site 6 {"200":6}, adresses 22560, exemples /sitemap.xml (18), /sitemap_index.xml (0), /fr/sitemap.xml (5653), /da/sitemap.xml (5983) ; 22542 autorisées] 0 pages produits connues ; 0 visitées ; 0 produits relevés ; 0 pages sans fiche produit lisible ; 0 retirés ; réponses {}.
+hema [ok] 1120 pages produits connues ; 400 visitées ; 254 produits relevés ; 146 pages sans fiche produit lisible ; 0 retirés ; réponses {"200":400}.
+flamant [injoignable] robots.txt injoignable : enseigne ignorée ce soir.
+comptoirdefamille [ok] [plans de site 1 {"200":1}, adresses 1, exemples /sitemap.xml (1) ; 1 autorisées] 0 pages produits connues ; 0 visitées ; 0 produits relevés ; 0 pages sans fiche produit lisible ; 0 retirés ; réponses {}.
+sarahlavoine [ok] 543 pages produits connues ; 400 visitées ; 341 produits relevés ; 59 pages sans fiche produit lisible ; 0 retirés ; réponses {"200":400}.
+fleux [ok] 1842 pages produits connues ; 400 visitées ; 349 produits relevés ; 51 pages sans fiche produit lisible ; 10 retirés ; réponses {"200":400}.
+caravane [ok] 259 pages produits connues ; 259 visitées ; 228 produits relevés ; 31 pages sans fiche produit lisible ; 0 retirés ; réponses {"200":259}.
+tediber [ok] 133 pages produits connues ; 133 visitées ; 133 produits relevés ; 0 pages sans fiche produit lisible ; 0 retirés ; réponses {"200":133}.
+lapeyre [ok] [plans de site 1 {"403":1}, adresses 0, exemples  ; 0 autorisées] 0 pages produits connues ; 0 visitées ; 0 produits relevés ; 0 pages sans fiche produit lisible ; 0 retirés ; réponses {}.
+bricodepot [ok] 4400 pages produits connues ; 400 visitées ; 216 produits relevés ; 180 pages sans fiche produit lisible ; 5 retirés ; réponses {"200":396,"404":4}.
+cdiscount [ok] [plans de site 1 {"404":1}, adresses 0, exemples  ; 0 autorisées] 0 pages produits connues ; 0 visitées ; 0 produits relevés ; 0 pages sans fiche produit lisible ; 0 retirés ; réponses {}.
+pomax [ok] 1008 pages produits connues ; 400 visitées ; 371 produits relevés ; 29 pages sans fiche produit lisible ; 0 retirés ; réponses {"200":400}.
+bloomingville [injoignable] robots.txt injoignable : enseigne ignorée ce soir.
+vitra [ok] [plans de site 40 {"403":40}, adresses 0, exemples  ; 0 autorisées] 0 pages produits connues ; 0 visitées ; 0 produits relevés ; 0 pages sans fiche produit lisible ; 0 retirés ; réponses {}.
+gubi [ok] 212 pages produits connues ; 212 visitées ; 178 produits relevés ; 34 pages sans fiche produit lisible ; 0 retirés ; réponses {"200":212}.
+normann [ok] [plans de site 1 {"403":1}, adresses 0, exemples  ; 0 autorisées] 0 pages produits connues ; 0 visitées ; 0 produits relevés ; 0 pages sans fiche produit lisible ; 0 retirés ; réponses {}.
+audo [ok] 1042 pages produits connues ; 400 visitées ; 328 produits relevés ; 72 pages sans fiche produit lisible ; 0 retirés ; réponses {"200":400}.
+andtradition [ok] [plans de site 1 {"200":1}, adresses 622, exemples /sitemap.xml (622) ; 622 autorisées] 24 pages produits connues ; 24 visitées ; 0 produits relevés ; 24 pages sans fiche produit lisible ; 0 retirés ; réponses {"200":24}.
+kartell [ok] 1797 pages produits connues ; 133 visitées ; 0 produits relevés ; 133 pages sans fiche produit lisible ; 0 retirés ; réponses {"200":133}.
+hkliving [ok] [plans de site 1 {"404":1}, adresses 0, exemples  ; 0 autorisées] 0 pages produits connues ; 0 visitées ; 0 produits relevés ; 0 pages sans fiche produit lisible ; 0 retirés ; réponses {}.
+madam-stoltz [ok] [plans de site 1 {"404":1}, adresses 0, exemples  ; 0 autorisées] 0 pages produits connues ; 0 visitées ; 0 produits relevés ; 0 pages sans fiche produit lisible ; 0 retirés ; réponses {}.
+maisondada [injoignable] robots.txt injoignable : enseigne ignorée ce soir.
+ateliervime [ok] [plans de site 11 {"200":11}, adresses 818, exemples /wp-sitemap.xml (0), /sitemap.xml (8), /sitemap.html (0), /sitemap-misc.xml (2) ; 810 autorisées] 0 pages produits connues ; 0 visitées ; 0 produits relevés ; 0 pages sans fiche produit lisible ; 0 retirés ; réponses {}.
+merci [ok] 411 pages produits connues ; 400 visitées ; 308 produits relevés ; 91 pages sans fiche produit lisible ; 0 retirés ; réponses {"200":399,"404":1}.
+harto [ok] 134 pages produits connues ; 134 visitées ; 116 produits relevés ; 18 pages sans fiche produit lisible ; 0 retirés ; réponses {"200":134}.
+petitefriture [ok] [plans de site 1 {"404":1}, adresses 0, exemples  ; 0 autorisées] 0 pages produits connues ; 0 visitées ; 0 produits relevés ; 0 pages sans fiche produit lisible ; 0 retirés ; réponses {}.
+moustache [ok] [plans de site 1 {"404":1}, adresses 0, exemples  ; 0 autorisées] 0 pages produits connues ; 0 visitées ; 0 produits relevés ; 0 pages sans fiche produit lisible ; 0 retirés ; réponses {}.
+bolia [ok] 255 pages produits connues ; 255 visitées ; 0 produits relevés ; 255 pages sans fiche produit lisible ; 0 retirés ; réponses {"200":255}.
+boconcept [ok] [plans de site 1 {"403":1}, adresses 0, exemples  ; 0 autorisées] 0 pages produits connues ; 0 visitées ; 0 produits relevés ; 0 pages sans fiche produit lisible ; 0 retirés ; réponses {}.
+kanndesign [ok] 93 pages produits connues ; 93 visitées ; 0 produits relevés ; 93 pages sans fiche produit lisible ; 0 retirés ; réponses {"200":93}.
+silvera [ok] 11994 pages produits connues ; 400 visitées ; 326 produits relevés ; 70 pages sans fiche produit lisible ; 0 retirés ; réponses {"200":396,"404":4}.
+lampegras [ok] [plans de site 5 {"200":5}, adresses 64, exemples /sitemap_index.xml (4), /post-sitemap.xml (41), /page-sitemap.xml (11), /category-sitemap.xml (5) ; 60 autorisées] 0 pages produits connues ; 0 visitées ; 0 produits relevés ; 0 pages sans fiche produit lisible ; 0 retirés ; réponses {}.
+ethnicraft [ok] 1703 pages produits connues ; 400 visitées ; 0 produits relevés ; 400 pages sans fiche produit lisible ; 0 retirés ; réponses {"200":400}.
+serax [ok] 1973 pages produits connues ; 400 visitées ; 320 produits relevés ; 80 pages sans fiche produit lisible ; 5 retirés ; réponses {"200":400}.
+housedoctor [injoignable] robots.txt injoignable : enseigne ignorée ce soir.
+broste [ok] [plans de site 16 {"200":16}, adresses 5486, exemples /sitemap.xml (25), /fr/sitemap_products_1.xml?from=15106966389085&to=15191073882461 (999), /fr/sitemap_products_2.xml?from=15191073915229&to=16678057968007 (471), /fr/sitemap_pages_1.xml?from=688576692573&to=763348287879 (36) ; 5461 autorisées] 0 pages produits connues ; 0 visitées ; 0 produits relevés ; 0 pages sans fiche produit lisible ; 0 retirés ; réponses {}.
+oyoy [ok] 218 pages produits connues ; 218 visitées ; 165 produits relevés ; 53 pages sans fiche produit lisible ; 0 retirés ; réponses {"200":218}.
+zuiver [ok] [plans de site 2 {"200":1,"403":1}, adresses 1545, exemples /media/sitemap/sitemap_zu_nl.xml (1545) ; 1545 autorisées] 0 pages produits connues ; 0 visitées ; 0 produits relevés ; 0 pages sans fiche produit lisible ; 0 retirés ; réponses {}.
+woood [ok] 2079 pages produits connues ; 400 visitées ; 260 produits relevés ; 139 pages sans fiche produit lisible ; 0 retirés ; réponses {"200":399,"erreur":1}.
+kare [injoignable] robots.txt injoignable : enseigne ignorée ce soir.
+cotetable [ok] [plans de site 1 {"200":1}, adresses 17, exemples /sitemap.xml (17) ; 17 autorisées] 0 pages produits connues ; 0 visitées ; 0 produits relevés ; 0 pages sans fiche produit lisible ; 0 retirés ; réponses {}.
+bensimon [ok] 499 pages produits connues ; 400 visitées ; 310 produits relevés ; 90 pages sans fiche produit lisible ; 0 retirés ; réponses {"200":400}.
+4murs [ok] 987 pages produits connues ; 400 visitées ; 312 produits relevés ; 88 pages sans fiche produit lisible ; 8 retirés ; réponses {"200":400}.
+tollens [ok] [plans de site 1 {"200":1}, adresses 2393, exemples /sitemap.xml (2393) ; 2384 autorisées] 20 pages produits connues ; 20 visitées ; 2 produits relevés ; 18 pages sans fiche produit lisible ; 0 retirés ; réponses {"200":20}.
+ressource [ok] 4113 pages produits connues ; 400 visitées ; 24 produits relevés ; 376 pages sans fiche produit lisible ; 0 retirés ; réponses {"200":400}.
